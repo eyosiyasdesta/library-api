@@ -21,3 +21,25 @@ REST API for books and members, built with Node.js, Express, MongoDB and Mongoos
 - 400: invalid input, JSON or ID
 - 404: record or route not found
 - 409: duplicate ISBN or email
+## Screenshots (Postman)
+
+### Create (POST)
+![POST](screenshots/POST.png)
+
+### Read all (GET)
+![GET all](screenshots/GET.png)
+
+### Read one (GET by ID)
+![GET by ID](screenshots/GET_by_ID.png)
+
+### Update (PUT)
+![PUT](screenshots/PUT.png)
+
+### Delete (DELETE)
+![DELETE](screenshots/DELETE.png)
+
+### Update a deleted record
+![Update deleted](screenshots/updateDeletedData.png)
+
+### Duplicate POST
+![Duplicate POST](screenshots/same_POST.png)
